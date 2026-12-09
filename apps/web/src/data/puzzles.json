@@ -1,0 +1,734 @@
+[
+ {
+  "id": 1,
+  "title": "重炮杀法",
+  "source": "基本杀法",
+  "fen": "3aka3/9/4c1N2/1C7/9/9/1r5n1/C3B4/4A4/4KAB2 w - - 0 1",
+  "mateIn": 2,
+  "solution": [
+   "a2a9",
+   "d9e8",
+   "b6b9"
+  ]
+ },
+ {
+  "id": 2,
+  "title": "马后炮杀",
+  "source": "基本杀法",
+  "fen": "3aka3/9/9/5N2C/9/9/4c2n1/4B4/4A4/3AK4 w - - 0 1",
+  "mateIn": 2,
+  "solution": [
+   "f6g8",
+   "e9e8",
+   "i6i8"
+  ]
+ },
+ {
+  "id": 3,
+  "title": "列马车杀",
+  "source": "基本杀法",
+  "fen": "4kab2/4a4/2N1b4/9/9/1R7/5r3/2c1BA3/6n2/2BA1KC2 w - - 0 1",
+  "mateIn": 2,
+  "solution": [
+   "b4b9",
+   "e7c9",
+   "g0g9"
+  ]
+ },
+ {
+  "id": 4,
+  "title": "黄鹂出谷",
+  "source": "梦入神机",
+  "fen": "5kc1c/1C2P4/b4N3/4P4/9/9/9/9/4p3r/2RK5 w - - 0 1",
+  "mateIn": 2,
+  "solution": [
+   "c0c9",
+   "g9c9",
+   "f7h8"
+  ]
+ },
+ {
+  "id": 5,
+  "title": "马后炮",
+  "source": "基本杀法",
+  "fen": "3a1k3/2r1a4/9/4C3N/9/9/9/9/2p6/4KA3 w - - 0 1",
+  "mateIn": 3,
+  "solution": [
+   "i6h8",
+   "f9f8",
+   "e6i6",
+   "e8d7",
+   "i6i8"
+  ]
+ },
+ {
+  "id": 6,
+  "title": "目视横流",
+  "source": "适情雅趣",
+  "fen": "4k4/3P2P2/b2N2R2/7r1/2b6/9/9/3n5/4p3r/2R2K3 w - - 0 1",
+  "mateIn": 3,
+  "solution": [
+   "g7e7",
+   "c5e7",
+   "d8e8",
+   "e9e8",
+   "c0c8"
+  ]
+ },
+ {
+  "id": 7,
+  "title": "见危致命",
+  "source": "适情雅趣",
+  "fen": "1rbak3r/1N1Ra4/cR2b1N2/9/9/9/9/9/5p3/4K4 w - - 0 1",
+  "mateIn": 3,
+  "solution": [
+   "d8d9",
+   "e8d9",
+   "b7e7",
+   "c9e7",
+   "b8d7"
+  ]
+ },
+ {
+  "id": 8,
+  "title": "由中应外",
+  "source": "梦入神机",
+  "fen": "1RN1k4/3P3rC/6n2/9/9/9/9/4p4/3p5/c1rAK4 w - - 0 1",
+  "mateIn": 3,
+  "solution": [
+   "d8e8",
+   "e9f9",
+   "e8e9",
+   "f9e9",
+   "c9d7"
+  ]
+ },
+ {
+  "id": 9,
+  "title": "弋不射宿",
+  "source": "梦入神机",
+  "fen": "3akab2/Rc1Pn4/7C1/6pN1/1r7/9/9/9/2pC5/3K2B1r w - - 0 1",
+  "mateIn": 3,
+  "solution": [
+   "h7e7",
+   "e8g7",
+   "h6g8",
+   "b8g8",
+   "d8e8"
+  ]
+ },
+ {
+  "id": 10,
+  "title": "对面笑",
+  "source": "基本杀法",
+  "fen": "5k3/9/9/9/9/7r1/4R4/4B4/9/4K1B2 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "e2g4",
+   "h4h8",
+   "e3e9",
+   "f9f8",
+   "e9e8",
+   "f8f7",
+   "e8h8"
+  ]
+ },
+ {
+  "id": 11,
+  "title": "二鬼拍门",
+  "source": "基本杀法",
+  "fen": "4ka3/3P1P3/4b4/9/9/9/9/9/3p2p2/4K4 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "e0f0",
+   "g1g0",
+   "f0f1",
+   "d1e1",
+   "f1f2",
+   "e1f1",
+   "f8f9"
+  ]
+ },
+ {
+  "id": 12,
+  "title": "钓鱼马杀",
+  "source": "基本杀法",
+  "fen": "3aka3/5P3/4b4/r3N4/9/8R/9/2n6/9/4KA3 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "f8f9",
+   "e9f9",
+   "e6g7",
+   "f9f8",
+   "i4f4",
+   "a6f6",
+   "f4f6"
+  ]
+ },
+ {
+  "id": 13,
+  "title": "侧面虎杀",
+  "source": "基本杀法",
+  "fen": "3k1a3/4a4/4b4/pR2p3p/6p2/2PN5/P3c3P/4B4/4A4/2BAK4 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "b6b9",
+   "e7c9",
+   "b9c9",
+   "d9d8",
+   "d4e6",
+   "d8d7",
+   "c9c7"
+  ]
+ },
+ {
+  "id": 14,
+  "title": "炮辗丹沙",
+  "source": "基本杀法",
+  "fen": "2Rakc3/4n4/4b4/9/4C4/9/4c4/2n1B3C/1r2A4/4KA3 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "i2i9",
+   "f9f6",
+   "i9d9",
+   "b1e1",
+   "f0e1",
+   "c2e1",
+   "d9d8"
+  ]
+ },
+ {
+  "id": 15,
+  "title": "博望烧屯",
+  "source": "适情雅趣",
+  "fen": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "i8i9",
+   "i7h9",
+   "f8f9",
+   "e8f9",
+   "i9g9",
+   "f9e8",
+   "g7f9"
+  ]
+ },
+ {
+  "id": 16,
+  "title": "开窗邀月",
+  "source": "适情雅趣",
+  "fen": "1n1k1a3/R8/b2ab4/2R6/9/6C2/9/4C4/3pArn1c/4K4 w - - 0 1",
+  "mateIn": 4,
+  "solution": [
+   "c6c9",
+   "e7c9",
+   "g4g9",
+   "f9e8",
+   "a8d8",
+   "d9d8",
+   "e2d2"
+  ]
+ },
+ {
+  "id": 17,
+  "title": "高钓马",
+  "source": "基本杀法",
+  "fen": "3k1a3/4a4/9/2R6/N8/9/6n2/5K3/4r4/9 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "c6c9",
+   "d9d8",
+   "a5c6",
+   "d8d7",
+   "c9c7",
+   "d7d8",
+   "c7c8",
+   "d8d7",
+   "c8d8"
+  ]
+ },
+ {
+  "id": 18,
+  "title": "大胆穿心",
+  "source": "基本杀法",
+  "fen": "2bak4/4aR3/c3b2r1/2R1C4/9/9/9/9/1r7/3AK4 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "f8e8",
+   "e9f9",
+   "e8e9",
+   "f9f8",
+   "c6c8",
+   "d9e8",
+   "c8e8",
+   "f8f7",
+   "e9f9"
+  ]
+ },
+ {
+  "id": 19,
+  "title": "大刀剜心",
+  "source": "基本杀法",
+  "fen": "4kab2/4aR3/4b4/4C4/9/6R2/5p3/9/3r3r1/4KA3 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "f8e8",
+   "e9d9",
+   "e8e9",
+   "d9d8",
+   "g4g8",
+   "f9e8",
+   "g8e8",
+   "d8d7",
+   "e9d9"
+  ]
+ },
+ {
+  "id": 20,
+  "title": "拔簧马杀",
+  "source": "基本杀法",
+  "fen": "1R1ak1b1R/9/1CNc3r1/4p4/6p1p/9/P8/4B1n2/2nCA2r1/2BAK3c w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "b9d9",
+   "e9e8",
+   "d9d8",
+   "e8e7",
+   "d8d7",
+   "e7e8",
+   "d7f7",
+   "e8d8",
+   "f7f8"
+  ]
+ },
+ {
+  "id": 21,
+  "title": "精忠报国",
+  "source": "适情雅趣",
+  "fen": "C4kbN1/R2Pa4/4ca3/4rNR2/6b2/6c2/9/4C4/4p3r/5K3 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "g6g9",
+   "g4g9",
+   "d8d9",
+   "f9f8",
+   "f6h7",
+   "e7h7",
+   "a8e8",
+   "e6e8",
+   "e2f2"
+  ]
+ },
+ {
+  "id": 22,
+  "title": "凿壁偷光",
+  "source": "适情雅趣",
+  "fen": "2bk1a3/1R2RN3/c3ba3/2n6/9/1C7/9/9/3r1p2r/1Cc1K4 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "b8d8",
+   "c6d8",
+   "b4b9",
+   "d8b9",
+   "e8b8",
+   "d9e9",
+   "b0b9",
+   "d1d9",
+   "f8d7"
+  ]
+ },
+ {
+  "id": 23,
+  "title": "螳臂挡车",
+  "source": "江湖残局",
+  "fen": "5k3/3Cc1P1r/2c2N3/9/9/9/9/9/3p2r2/3CKR3 w - - 0 1",
+  "mateIn": 5,
+  "solution": [
+   "f7h8",
+   "f9e9",
+   "f0f9",
+   "e9f9",
+   "g8f8",
+   "f9e9",
+   "f8e8",
+   "e9d9",
+   "e8e9"
+  ]
+ },
+ {
+  "id": 24,
+  "title": "下车伏谒",
+  "source": "适情雅趣",
+  "fen": "R2akab2/3n3P1/1NC1b4/5R3/2p3p2/9/9/5p3/4r3r/5K3 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "c7c9",
+   "d9e8",
+   "f6f9",
+   "e9f9",
+   "c9c8",
+   "f9f8",
+   "h8g8",
+   "f8f7",
+   "a9f9",
+   "e8f9",
+   "c8c7"
+  ]
+ },
+ {
+  "id": 25,
+  "title": "沉鱼落雁",
+  "source": "适情雅趣",
+  "fen": "2bk5/1R5N1/9/9/9/9/9/5Cr2/r2p1p3/4K2R1 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "b8d8",
+   "d9d8",
+   "h8f7",
+   "d8d7",
+   "f7e9",
+   "d7d8",
+   "h0h8",
+   "g2g8",
+   "h8g8",
+   "d8d9",
+   "f2f9"
+  ]
+ },
+ {
+  "id": 26,
+  "title": "匹马平胡",
+  "source": "适情雅趣",
+  "fen": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "d3e5",
+   "d7e8",
+   "e6d6",
+   "c7d7",
+   "h9f9",
+   "e8f9",
+   "d6c6",
+   "d9e9",
+   "e5d7",
+   "e9e8",
+   "c6c8"
+  ]
+ },
+ {
+  "id": 27,
+  "title": "双蛇入窟",
+  "source": "梦入神机",
+  "fen": "N2k1cc2/2P1aP3/3P1a3/9/9/9/4r4/9/2p1r4/3K3R1 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "c8c9",
+   "f9c9",
+   "d7d8",
+   "d9e9",
+   "d8d9",
+   "g9d9",
+   "h0h9",
+   "e8f9",
+   "h9f9",
+   "d9f9",
+   "a9c8"
+  ]
+ },
+ {
+  "id": 28,
+  "title": "将军出塞",
+  "source": "梦入神机",
+  "fen": "r1b1ka3/1R2a4/N3b4/p8/9/1c7/6n2/C4p3/1r2p4/C4K3 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "a7c8",
+   "e9d9",
+   "a2a9",
+   "d9d8",
+   "c8d6",
+   "d8d7",
+   "a0d0",
+   "e1d1",
+   "d6b7",
+   "d1c1",
+   "b8d8"
+  ]
+ },
+ {
+  "id": 29,
+  "title": "大刀挖心",
+  "source": "基本杀法",
+  "fen": "2bakN3/4aR3/4b4/1C1R5/6n2/9/C3c4/2n1B3c/4Ar3/4KA3 w - - 0 1",
+  "mateIn": 6,
+  "solution": [
+   "f8e8",
+   "e9e8",
+   "d6d8",
+   "e8e9",
+   "d8d9",
+   "e9e8",
+   "d9d8",
+   "e8e9",
+   "a3a9",
+   "c9a7",
+   "b6b9"
+  ]
+ },
+ {
+  "id": 30,
+  "title": "群鼠争穴",
+  "source": "适情雅趣",
+  "fen": "3k2b2/4P4/crR1b2Rc/9/9/9/9/1C3N1C1/4p1r2/2p2K3 w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "c7c9",
+   "e7c9",
+   "h7d7",
+   "a7d7",
+   "h2h9",
+   "g9e7",
+   "b2d2",
+   "d7c7",
+   "f2d3",
+   "c7d7",
+   "d3c5",
+   "d7c7",
+   "c5d7"
+  ]
+ },
+ {
+  "id": 31,
+  "title": "沧海遗珠",
+  "source": "适情雅趣",
+  "fen": "2bnk4/9/b8/2PRp1RN1/9/9/9/1C2B1r2/4p1r2/c1pC1K2c w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "g6g9",
+   "g2g9",
+   "h6f7",
+   "e9e8",
+   "d6d8",
+   "e8e7",
+   "d8e8",
+   "e7e8",
+   "f7d6",
+   "e8e7",
+   "d6c8",
+   "e7d7",
+   "c6d6"
+  ]
+ },
+ {
+  "id": 32,
+  "title": "兵贵拙速",
+  "source": "适情雅趣",
+  "fen": "4k1br1/r3aPRN1/2Rab1P1n/8p/6P2/8C/9/9/3p1p3/4K2c1 w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "f8f9",
+   "e9f9",
+   "c7c9",
+   "e7c9",
+   "g8g9",
+   "f9f8",
+   "g7f7",
+   "e8f7",
+   "i4f4",
+   "f7e8",
+   "h8f7",
+   "f8f7",
+   "g5f5"
+  ]
+ },
+ {
+  "id": 33,
+  "title": "运筹决胜",
+  "source": "适情雅趣",
+  "fen": "4k4/5P3/3P5/9/6b2/9/9/2p3p2/4AK1nr/3A1C3 w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "f8e8",
+   "e9e8",
+   "f0e0",
+   "g5e7",
+   "e1d2",
+   "e7g9",
+   "d0e1",
+   "g9e7",
+   "d7e7",
+   "e8e9",
+   "e7e8",
+   "e9d9",
+   "e0d0"
+  ]
+ },
+ {
+  "id": 34,
+  "title": "青云得路",
+  "source": "梦入神机",
+  "fen": "n2ak1nr1/3PaP2c/6R2/2p3p1C/2b3b2/9/9/9/4pp3/3K5 w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "g7g9",
+   "h9g9",
+   "i6c6",
+   "e1d1",
+   "d0d1",
+   "f1e1",
+   "d1d2",
+   "e8d7",
+   "c6c9",
+   "d9e8",
+   "f8e8",
+   "d7e8",
+   "d8d9"
+  ]
+ },
+ {
+  "id": 35,
+  "title": "气吞关右",
+  "source": "适情雅趣",
+  "fen": "2baka3/3P3N1/bN7/7nc/9/4C1P2/P5n1P/B3R3B/4Apr2/2RAK3c w - - 0 1",
+  "mateIn": 7,
+  "solution": [
+   "e4a4",
+   "g3e2",
+   "d8d9",
+   "e9e8",
+   "c0c8",
+   "e8e7",
+   "h8f9",
+   "e7f7",
+   "b7d8",
+   "f7f8",
+   "d8e6",
+   "f8f7",
+   "e6g5"
+  ]
+ },
+ {
+  "id": 36,
+  "title": "鸳鸯戏水",
+  "source": "适情雅趣",
+  "fen": "4kab1C/4a4/9/1R7/4P1N2/2N3B2/1n5r1/4n4/4A4/c1BAK4 w - - 0 1",
+  "mateIn": 8,
+  "solution": [
+   "b6b9",
+   "e8d9",
+   "g5f7",
+   "e9e8",
+   "b9b8",
+   "e8e7",
+   "e5e6",
+   "e7f7",
+   "e6f6",
+   "f7e7",
+   "f6f7",
+   "e7f7",
+   "c4d6",
+   "f7e7",
+   "b8b7"
+  ]
+ },
+ {
+  "id": 37,
+  "title": "雪夜访戴",
+  "source": "适情雅趣",
+  "fen": "1c2kar2/3Pa4/N3b4/4C2R1/2b1CR3/9/9/9/5p3/2rnK4 w - - 0 1",
+  "mateIn": 8,
+  "solution": [
+   "f5f9",
+   "b9f9",
+   "d8e8",
+   "e9d9",
+   "e8e9",
+   "d9d8",
+   "a7c6",
+   "d8d7",
+   "c6b8",
+   "d7d8",
+   "h6h8",
+   "g9g8",
+   "h8g8",
+   "f9f8",
+   "g8f8"
+  ]
+ },
+ {
+  "id": 38,
+  "title": "潜鱼恋藻",
+  "source": "梦入神机",
+  "fen": "5a3/4ak3/9/4P4/5N3/5n3/5C3/3A1p3/3p1p3/4K4 w - - 0 1",
+  "mateIn": 8,
+  "solution": [
+   "f5g7",
+   "e8f7",
+   "e6e7",
+   "f1f0",
+   "f3f0",
+   "d1d0",
+   "e0d0",
+   "f4e2",
+   "d2e1",
+   "f9e8",
+   "g7h9",
+   "f8f9",
+   "e7e8",
+   "f2f1",
+   "h9g7"
+  ]
+ },
+ {
+  "id": 39,
+  "title": "三请诸葛",
+  "source": "适情雅趣",
+  "fen": "3ak1P1P/4a4/9/9/4p3C/c3C1R2/9/5p3/2rp5/4K1R2 w - - 0 1",
+  "mateIn": 9,
+  "solution": [
+   "g9f9",
+   "e9f9",
+   "g4g9",
+   "f9f8",
+   "g0g8",
+   "f8f7",
+   "g8g7",
+   "f7f8",
+   "g9g8",
+   "f8f9",
+   "g7f7",
+   "e8f7",
+   "g8g9",
+   "f9f8",
+   "i5f5",
+   "f7e8",
+   "e4f4"
+  ]
+ },
+ {
+  "id": 40,
+  "title": "迎头痛击",
+  "source": "江湖残局",
+  "fen": "2ca1k3/4P1r1R/4ba3/7Cp/8r/7C1/7n1/9/3p1pp2/3nK4 w - - 0 1",
+  "mateIn": 9,
+  "solution": [
+   "i8i9",
+   "g8g9",
+   "h6h9",
+   "g9g6",
+   "h9h3",
+   "e7g9",
+   "h4h9",
+   "g9e7",
+   "h9h5",
+   "e7g9",
+   "i9g9",
+   "g6g9",
+   "e8f8",
+   "f9f8",
+   "h3f3",
+   "f7e8",
+   "h5f5"
+  ]
+ }
+]

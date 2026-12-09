@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+.env
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+.pnpm-store
+e2e/out-*.png
+apps/web/android/app/build
+apps/web/android/.gradle
+packages/engine/build
+packages/engine/vendor
+apps/web/public/engine/pikafish.nnue
+.DS_Store
+.dev-jwt-secret
